@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Google Visit Notifier",
+  "version": "1.0.0",
+  "description": "Shows a notification when visiting any Google page.",
+  "permissions": [
+    "notifications",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
