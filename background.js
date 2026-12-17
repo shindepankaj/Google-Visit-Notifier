@@ -3,11 +3,11 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
     try {
       const url = new URL(tab.url);
 
-      // Matches google.com, https://google.com, https://google.com, google.co.in, etc.
+      // Matches google.com, subdomains (e.g., mail.google.com), and regional Google domains (e.g., google.co.in)
       if (url.hostname === "google.com" || url.hostname.endsWith(".google.com") || url.hostname.includes(".google.")) {
         chrome.notifications.create({
           type: "basic",
-          iconUrl: "icon.png",
+          iconUrl: "icon128.png",
           title: "Google Page Visited",
           message: `You opened: ${tab.title || url.hostname}`,
           priority: 1
