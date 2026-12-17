@@ -39,7 +39,9 @@ This extension uses minimal permissions required for core functionality:
 Google-Visit-Notifier/
 ├── manifest.json     # Extension configuration (Manifest V3)
 ├── background.js     # Service worker listening for Google domain visits
-├── icon.png          # Extension and notification icon (48x48 & 128x128)
+├── icon16.png        # Toolbar & favicon icon (16x16)
+├── icon48.png        # Extensions management icon (48x48)
+├── icon128.png       # Chrome Web Store & notification icon (128x128)
 └── README.md         # Project documentation
 ```
 
